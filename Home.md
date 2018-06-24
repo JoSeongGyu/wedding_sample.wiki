@@ -1,7 +1,7 @@
 Welcome to the wedding_sample wiki!
 
 
-Naver API Pari for Maps
+### Naver API Pari for Maps
 
 | key | value|
 |--|--|
